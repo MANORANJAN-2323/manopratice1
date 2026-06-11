@@ -1,1 +1,1 @@
-create pratice1.txt file
+welcome to pratice session one of github
